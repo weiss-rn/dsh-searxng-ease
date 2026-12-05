@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "SearXNG bridge",
+    "description": "Search the web through a SearXNG server on your LAN or a remote host. Save your server URL here, then choose SearXNG bridge in Plugins → Built-in plugin settings → Web search and fetch. Search terms go to that server, which must allow JSON responses. The bridge starts no local service and does not change web fetch. Switch providers before turning off the bridge."
+  }
+}

@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-searxng-ease
+      name: dsh-searxng-ease
+      config: {}
